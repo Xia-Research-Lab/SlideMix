@@ -14,6 +14,7 @@
 
 [![Open In Colab](https://img.shields.io/badge/Open_In_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/github/Xia-Research-Lab/SlideMix/blob/main/demo.ipynb)
 [![Demo Data](https://img.shields.io/badge/Demo_Data-Release-111827?style=for-the-badge&logo=github)](https://github.com/Xia-Research-Lab/SlideMix/releases/tag/demo-data)
+[![Hugging Face](https://img.shields.io/badge/🤗_Hugging_Face-Model-FFD21E?style=for-the-badge)](https://huggingface.co/chadkw/Slidemix)
 
 <p align="center">
   <a href="#-highlights">Highlights</a> |
@@ -31,7 +32,7 @@
 |     Date      | Update                                                                                                   |
 | :-----------: | :------------------------------------------------------------------------------------------------------- |
 | 🖼️ **2026.11** | Demo dataset expanded with additional sample images. Plus other expanded demo code.                     |
-| 📄 **2026.11** | Started Adding Model on HuggingFace!                                                                     |
+| 🤗 **2026.11** | Started adding models on [Hugging Face](https://huggingface.co/chadkw/Slidemix)!                         |
 | 🧪 **2026.11** | Demo notebook and [demo data](https://github.com/Xia-Research-Lab/SlideMix/releases/tag/demo-data) released. |
 | 📄 **2026.10** | Preprint available on [arXiv](https://arxiv.org/abs/2609.00396) and code released.                       |
 
